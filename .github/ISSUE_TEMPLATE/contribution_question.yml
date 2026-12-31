@@ -7,6 +7,7 @@ body:
         Read the [contribution guide](https://github.com/TogetherWeOwn/agent-avatar-generator/blob/main/CONTRIBUTING.md) and search existing pull requests and issues first.
 
         > **Privacy notice:** Do not include credentials, secrets or tokens (including redacted fragments), customer data, or internal references.
+        > [Report suspected vulnerabilities or accidental disclosures privately](https://github.com/TogetherWeOwn/agent-avatar-generator/security/advisories/new). Keep the details out of this form. Omit personal information from paths, screenshots, and logs.
   - type: textarea
     id: question
     attributes:
