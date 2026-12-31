@@ -7,6 +7,8 @@ body:
       value: |
         Thanks for proposing an improvement. Describe the problem first — a good proposal
         can be accepted on the strength of its motivation alone.
+
+        > **Privacy notice:** Do not include credentials, secrets or tokens (including redacted fragments), customer data, or internal references.
   - type: textarea
     id: problem
     attributes:
